@@ -944,5 +944,16 @@
     "tiktok": {
       "aviso": "2026-11-29T12:30+01:00"
     }
+  },
+  "reel-robos": {
+    "instagram": {
+      "id": "18018615440990148",
+      "fecha": "2026-11-30T18:30+01:00"
+    },
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7714018342733907990",
+      "estado": "SEND_TO_USER_INBOX",
+      "fecha": "2026-11-30T18:30+01:00"
+    }
   }
 }
