@@ -987,5 +987,16 @@
     "tiktok": {
       "aviso": "2026-12-01T21:00+01:00"
     }
+  },
+  "reel-valencia-sol": {
+    "instagram": {
+      "id": "17909148663354613",
+      "fecha": "2026-12-02T18:30+01:00"
+    },
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7714760461245270038",
+      "estado": "SEND_TO_USER_INBOX",
+      "fecha": "2026-12-02T18:30+01:00"
+    }
   }
 }
