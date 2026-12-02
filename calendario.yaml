@@ -908,3 +908,70 @@ publicaciones:
 
       #urbanfatbikes #fatbike #propositos2027 #bicicletaelectrica #seguridadvial
 
+  # --- Semana del 4 al 8/1/2027 (revisión del 2/12/2026) ---
+  - id: reel-reyes
+    fecha: "2027-01-04 18:30"
+    archivos:
+      - rapido-reyes.mp4  # reel rápido (reels_rapidos.py)
+    texto: |
+      Una fatbike para Reyes, sí… pero de 250 W y ayuda hasta 25 km/h 👑
+
+      Si cumple la norma europea EN 15194 es una bicicleta: sin carné, sin matrícula y sin seguro obligatorio. Si se pasa, es un vehículo de motor (L1e).
+
+      Mándaselo a quien le vaya a pedir una a los Reyes.
+
+      #urbanfatbikes #fatbike #reyesmagos #bicicletaelectrica #regalo
+
+  - id: reel-cabalgata
+    fecha: "2027-01-05 18:30"
+    archivos:
+      - rapido-cabalgata.mp4  # reel rápido (reels_rapidos.py)
+    texto: |
+      Cabalgata de Reyes en València: 3 normas si vas en bici 🐫
+
+      1. Con las calles llenas de gente, bájate y camina con la bici por la acera.
+      2. Aparca en un aparcabicis y usa candado en U.
+      3. De vuelta, de noche: luces encendidas.
+
+      Mándaselo a quien va a ver a los Reyes esta tarde.
+
+      #urbanfatbikes #valencia #cabalgatadereyes #bicivalencia #fatbike
+
+  - id: reel-rebajas
+    fecha: "2027-01-06 18:30"
+    archivos:
+      - rapido-rebajas.mp4  # reel rápido (reels_rapidos.py)
+    texto: |
+      «Solo para terreno privado»: si pasa de 250 W o 25 km/h, no es una bici para la calle ⚠️
+
+      En rebajas verás fatbikes muy potentes a buen precio. Antes de comprar, mira la potencia, la velocidad de ayuda y que tenga informe según la norma EN 15194.
+
+      Mándaselo a quien esté mirando rebajas.
+
+      #urbanfatbikes #fatbike #rebajas #bicicletaelectrica #fatbikelegal
+
+  - id: reel-agarrado
+    fecha: "2027-01-07 18:30"
+    archivos:
+      - rapido-agarrado.mp4  # reel rápido (reels_rapidos.py)
+    texto: |
+      Agarrarte a otro vehículo en marcha está prohibido en la Ordenanza de Movilidad de València (art. 32) 🚫
+
+      Ni a un patinete, ni a un coche, ni a otra bici. Una caída a esa velocidad sale muy cara.
+
+      Mándaselo a quien lo hace.
+
+      #urbanfatbikes #valencia #normasbici #seguridadvial #fatbike
+
+  - id: reel-rutina
+    fecha: "2027-01-08 18:30"
+    archivos:
+      - rapido-rutina.mp4  # reel rápido (reels_rapidos.py)
+    texto: |
+      Vuelta a la rutina: 250 W, batería de 48 V y 50-55 km de autonomía según el fabricante 🚲
+
+      La urbanfatbikes V8, nueva en España, ensayada según la norma europea EN 15194. Al trabajo sin atascos y sin buscar aparcamiento.
+
+      Mándaselo a quien odia el atasco de cada mañana.
+
+      #urbanfatbikes #fatbike #valencia #movilidadurbana #bicicletaelectrica

@@ -1769,3 +1769,113 @@ reels:
         texto: ¿Cuál es el tuyo? *Dínoslo* en comentarios
         tiempos: 4
 
+  # --- Revisión del 2/12/2026: semana del 4 al 8/1/2027 ---
+  reyes:
+    musica: inspira-2
+    estilo: claro
+    progreso: si
+    transicion: barrido
+    golpes:
+      - fondo: {escena: sofa, desde: 1.0}
+        texto: "Queridos Reyes Magos: quiero una *fatbike…*"
+        tiempos: 4
+      - fondo: {color: oscuro}
+        texto: …pero *legal*
+        ficha: [[Motor, "250 W"], [Ayuda hasta, "25 km/h"], [Acelerador, "hasta 6 km/h"], [Informe, "EN 15194"]]
+        tiempos: 8
+      - fondo: {color: oscuro}
+        texto: ¿Sin carné *ni seguro?*
+        quiz: {opciones: ["SÍ", "NO"], correcta: 0, cuenta: 2, explica: "Si cumple todo, es una *bicicleta*"}
+        tiempos: 7
+      - fondo: {color: turquesa}
+        texto: "*Mándaselo* a quien le pida una a los Reyes"
+        tiempos: 4
+
+  agarrado:
+    musica: urban-1
+    estilo: aviso
+    progreso: si
+    transicion: barrido
+    golpes:
+      - fondo: {escena: bici, desde: 1.0}
+        texto: Vas en bici y te agarras a un *patinete* para que tire…
+        tiempos: 4
+      - fondo: {color: oscuro}
+        texto: ¿Está *permitido?*
+        quiz: {opciones: ["SÍ", "NO"], correcta: 1, cuenta: 2, explica: "En València, *prohibido*"}
+        tiempos: 7
+      - fondo: {color: rojo}
+        texto: Ni a un patinete, ni a un coche, ni a *otra bici*
+        pegatina: "no"
+        tiempos: 3
+      - fondo: {color: oscuro}
+        texto: "*Mándaselo* a quien lo hace"
+        tiempos: 4
+
+  cabalgata:
+    musica: inspira-1
+    estilo: neon
+    progreso: si
+    transicion: barrido
+    golpes:
+      - fondo: {escena: bici, desde: 2.0}
+        texto: ¿A la *Cabalgata de Reyes* en València? Ve en bici
+        tiempos: 4
+      - fondo: {icono: cebra}
+        marca: 1/3
+        texto: Calles cortadas, *pero la bici pasa*… andando por la acera
+        tiempos: 3
+      - fondo: {color: turquesa}
+        marca: 2/3
+        texto: Aparca en un *aparcabicis* con candado en U
+        tiempos: 3
+      - fondo: {icono: luces}
+        marca: 3/3
+        texto: Vuelta de noche, *luces encendidas*
+        tiempos: 3
+      - fondo: {color: turquesa}
+        texto: "*Mándaselo* a quien va a ver a los Reyes"
+        tiempos: 4
+
+  rebajas:
+    musica: urban-2
+    estilo: aviso
+    progreso: si
+    transicion: barrido
+    golpes:
+      - fondo: {color: rojo}
+        texto: Rebajas y fatbike barata «solo para *terreno privado»*…
+        tiempos: 4
+      - fondo: {color: oscuro}
+        texto: ¿Puedes usarla *en la calle?*
+        quiz: {opciones: ["SÍ", "NO"], correcta: 1, cuenta: 2, explica: "Si pasa de 250 W o 25 km/h, *no*"}
+        tiempos: 7
+      - fondo: {color: oscuro}
+        texto: Antes de comprar, *comprueba*
+        ficha: [[Motor, "250 W"], [Ayuda hasta, "25 km/h"], [Informe, "EN 15194"]]
+        tiempos: 7
+      - fondo: {color: rojo}
+        texto: "*Mándaselo* a quien esté mirando rebajas"
+        tiempos: 4
+
+  rutina:
+    musica: tranquila-1
+    estilo: neon
+    progreso: si
+    transicion: barrido
+    golpes:
+      - fondo: {foto: sergio/v8-lado-real.jpg, encajar: si, y: 0.62}
+        texto: Vuelta a la rutina… ¿y si vas *en fatbike* al trabajo?
+        nuevo: [800, 1450]
+        tiempos: 4
+      - fondo: {color: oscuro}
+        texto: La urbanfatbikes V8 *en cifras*
+        ficha: [[Motor, "250 W"], [Ayuda hasta, "25 km/h"], [Batería, "48 V · 15,6 Ah"], [Autonomía, "50-55 km"]]
+        tiempos: 8
+      - fondo: {foto: sergio/v8-frente-real.jpg}
+        texto: Sin atascos ni *buscar aparcamiento*
+        tiempos: 3
+      - fondo: {color: turquesa}
+        texto: "*Mándaselo* a quien odia el atasco de cada mañana"
+        tiempos: 4
+

@@ -490,3 +490,40 @@ historias:
       titulo: ¿Qué quieres ver en *2027?*
       subtitulo: Escríbenos por mensaje y lo preparamos.
       tamano: 100
+
+  # --- Semana del 4 al 10/1/2027 (revisión del 2/12/2026) ---
+  - id: reyes-pregunta
+    fecha: "2027-01-05 21:00"
+    diapositiva:
+      tipo: portada
+      antetitulo: Te preguntamos
+      titulo: ¿Qué te han traído los *Reyes?*
+      subtitulo: Cuéntanoslo por mensaje.
+      tamano: 100
+
+  - id: dato-250
+    fecha: "2027-01-07 21:00"
+    diapositiva:
+      tipo: dato
+      antetitulo: Dato de la norma
+      numero: 250
+      unidad: W
+      texto: es la potencia máxima de una bici eléctrica legal en España.
+
+  - id: sabado-ruta
+    fecha: "2027-01-09 12:30"
+    diapositiva:
+      tipo: portada
+      antetitulo: Plan de sábado
+      titulo: Ruta por el *Turia* en bici
+      subtitulo: Más de 9 km de parque en mitad de València.
+      tamano: 100
+
+  - id: domingo-pregunta
+    fecha: "2027-01-10 12:30"
+    diapositiva:
+      tipo: portada
+      antetitulo: Te preguntamos
+      titulo: ¿Para qué usarías una *fatbike?*
+      subtitulo: Trabajo, paseo o escapadas. Dínoslo por mensaje.
+      tamano: 100
