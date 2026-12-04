@@ -1030,5 +1030,16 @@
     "tiktok": {
       "aviso": "2026-12-03T21:00+01:00"
     }
+  },
+  "reel-acelerador-v8": {
+    "instagram": {
+      "id": "18123416371989809",
+      "fecha": "2026-12-04T18:30+01:00"
+    },
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7715502664821540886",
+      "estado": "SEND_TO_USER_INBOX",
+      "fecha": "2026-12-04T18:30+01:00"
+    }
   }
 }
