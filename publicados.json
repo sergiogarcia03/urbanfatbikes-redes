@@ -1065,5 +1065,16 @@
     "tiktok": {
       "aviso": "2026-12-06T12:30+01:00"
     }
+  },
+  "reel-bateria": {
+    "instagram": {
+      "id": "18112350800265963",
+      "fecha": "2026-12-07T18:30+01:00"
+    },
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7716615921774823446",
+      "estado": "SEND_TO_USER_INBOX",
+      "fecha": "2026-12-07T18:30+01:00"
+    }
   }
 }
