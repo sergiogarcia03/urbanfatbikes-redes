@@ -975,3 +975,71 @@ publicaciones:
       Mándaselo a quien odia el atasco de cada mañana.
 
       #urbanfatbikes #fatbike #valencia #movilidadurbana #bicicletaelectrica
+
+  # --- Semana del 11 al 15/1/2027 (revisión del 9/12/2026) ---
+  - id: reel-primera-salida
+    fecha: "2027-01-11 18:30"
+    archivos:
+      - rapido-primera-salida.mp4  # reel rápido (reels_rapidos.py)
+    texto: |
+      ¿Bici eléctrica nueva por Reyes? 3 consejos antes de la primera salida 🎁
+
+      1. Ajusta el sillín para tocar el suelo de puntillas.
+      2. Empieza en el nivel 1 de asistencia hasta que la controles.
+      3. Prueba frenos y luces antes de salir.
+
+      Mándaselo a quien estrena bici este año.
+
+      #urbanfatbikes #fatbike #bicicletaelectrica #consejos #seguridadvial
+
+  - id: reel-patrulla
+    fecha: "2027-01-12 18:30"
+    archivos:
+      - rapido-patrulla.mp4  # reel rápido (reels_rapidos.py)
+    texto: |
+      València tiene una unidad de la Policía Local que patrulla los carriles bici en patinete (El Debate, 23/02/2026) 🚔
+
+      Controlan bicis y patinetes: velocidad, alcohol y drogas. Si tu bici cumple la norma y vas con cabeza, nada que temer.
+
+      Mándaselo a quien va en bici por València.
+
+      #urbanfatbikes #valencia #carrilbici #policialocal #fatbike
+
+  - id: reel-nadie-mira
+    fecha: "2027-01-13 18:30"
+    archivos:
+      - rapido-nadie-mira.mp4  # reel rápido (reels_rapidos.py)
+    texto: |
+      3 cosas que casi nadie mira al comprar una fatbike: informe EN 15194, acelerador a 6 km/h y frenos 🔍
+
+      La urbanfatbikes V8, nueva en España, está ensayada según la norma europea EN 15194, tiene el acelerador limitado a 6 km/h y frenos de disco hidráulicos delante y detrás.
+
+      Mándaselo a quien está pensando en comprarse una.
+
+      #urbanfatbikes #fatbike #fatbikelegal #bicicletaelectrica #EN15194
+
+  - id: reel-movil
+    fecha: "2027-01-14 18:30"
+    archivos:
+      - rapido-movil.mp4  # reel rápido (reels_rapidos.py)
+    texto: |
+      Usar el móvil en la mano mientras vas en bici: 200 € de multa 📵
+
+      Vale también para las bicis eléctricas. Si necesitas contestar, para y apártate.
+
+      Mándaselo a quien va en bici con el móvil.
+
+      #urbanfatbikes #normasbici #seguridadvial #dgt #fatbike
+
+  - id: reel-anillo
+    fecha: "2027-01-15 18:30"
+    archivos:
+      - rapido-anillo.mp4  # reel rápido (reels_rapidos.py)
+    texto: |
+      Más de 7 millones de usuarios en 5 años: así de usado es el Anillo Ciclista de València, según el Ajuntament 🚲
+
+      Es el carril bici que rodea Ciutat Vella, el centro histórico. ¿Lo usas para ir al trabajo o de paseo?
+
+      Mándaselo a quien vive en València.
+
+      #urbanfatbikes #valencia #anillociclista #carrilbici #bicivalencia
