@@ -1879,3 +1879,119 @@ reels:
         texto: "*Mándaselo* a quien odia el atasco de cada mañana"
         tiempos: 4
 
+  # --- Revisión del 9/12/2026: semana del 11 al 15/1/2027 ---
+  primera-salida:
+    musica: urban-1
+    estilo: claro
+    progreso: si
+    transicion: barrido
+    golpes:
+      - fondo: {escena: bici, desde: 1.0}
+        texto: ¿Bici eléctrica nueva por Reyes? *3 consejos* antes de salir
+        tiempos: 4
+      - fondo: {color: turquesa}
+        marca: 1/3
+        texto: Ajusta el sillín para *tocar el suelo* de puntillas
+        tiempos: 3
+      - fondo: {icono: velocimetro}
+        marca: 2/3
+        texto: Empieza en el *nivel 1* de asistencia
+        tiempos: 3
+      - fondo: {icono: luces}
+        marca: 3/3
+        texto: Prueba *frenos y luces* antes de salir
+        tiempos: 3
+      - fondo: {color: turquesa}
+        texto: "*Mándaselo* a quien estrena bici este año"
+        tiempos: 4
+
+  patrulla:
+    musica: urban-2
+    estilo: aviso
+    progreso: si
+    transicion: barrido
+    golpes:
+      - fondo: {noticia: {medio: El Debate, fecha: 23/02/2026, titular: "València estrena una unidad de la Policía Local en patinete para los carriles bici"}}
+        texto: En València la policía vigila el carril bici… *en patinete*
+        tiempos: 4
+      - fondo: {color: oscuro}
+        texto: ¿Pueden pararte *si vas en bici?*
+        quiz: {opciones: ["SÍ", "NO"], correcta: 0, cuenta: 2, explica: "Controlan bicis y *patinetes*"}
+        tiempos: 7
+      - fondo: {icono: velocimetro}
+        texto: Velocidad, alcohol y *drogas*
+        tiempos: 3
+      - fondo: {color: rojo}
+        texto: "*Mándaselo* a quien va en bici por València"
+        tiempos: 4
+
+  nadie-mira:
+    musica: inspira-1
+    estilo: neon
+    progreso: si
+    transicion: barrido
+    golpes:
+      - fondo: {foto: sergio/v8-frente-real.jpg}
+        texto: 3 cosas que *nadie mira* al comprar una fatbike
+        nuevo: [800, 1450]
+        tiempos: 4
+      - fondo: {color: oscuro}
+        marca: 1/3
+        texto: El informe según la norma *EN 15194*
+        tiempos: 3
+      - fondo: {icono: velocimetro, valor: 6}
+        marca: 2/3
+        texto: Acelerador limitado a *6 km/h*
+        tiempos: 3
+      - fondo: {foto: v8-estudio.webp, encajar: si, y: 0.62}
+        marca: 3/3
+        texto: Frenos de *disco hidráulicos*
+        tiempos: 3
+      - fondo: {color: turquesa}
+        texto: "*Mándaselo* a quien está pensando en comprarse una"
+        tiempos: 4
+
+  movil:
+    musica: inspira-2
+    estilo: claro
+    progreso: si
+    transicion: barrido
+    golpes:
+      - fondo: {escena: bici, desde: 2.0}
+        texto: ¿Contestar un mensaje *mientras vas en bici?*
+        tiempos: 4
+      - fondo: {color: oscuro}
+        texto: ¿Te pueden *multar?*
+        quiz: {opciones: ["SÍ", "NO"], correcta: 0, cuenta: 2, explica: "*200 €* de multa"}
+        tiempos: 7
+      - fondo: {icono: movil}
+        texto: Ni para un *mensaje rápido*
+        pegatina: "no"
+        tiempos: 3
+      - fondo: {color: turquesa}
+        texto: "*Mándaselo* a quien va en bici con el móvil"
+        tiempos: 4
+
+  anillo:
+    musica: urban-1
+    estilo: caja
+    progreso: si
+    transicion: barrido
+    golpes:
+      - fondo: {foto: sergio/v8-lado-real.jpg, encajar: si, y: 0.62}
+        texto: El carril bici que da *la vuelta* al centro de València
+        tiempos: 4
+      - fondo: {noticia: {medio: Ajuntament de València, titular: "El anillo ciclista de València supera los 7 millones de usuarios en cinco años"}}
+        texto: El *Anillo Ciclista*
+        tiempos: 4
+      - fondo: {color: oscuro}
+        numero: "+7"
+        texto: "*millones* de usuarios en 5 años"
+        tiempos: 3
+      - fondo: {color: turquesa}
+        texto: Rodea *Ciutat Vella*, el centro histórico
+        tiempos: 3
+      - fondo: {color: turquesa}
+        texto: "*Mándaselo* a quien vive en València"
+        tiempos: 4
+

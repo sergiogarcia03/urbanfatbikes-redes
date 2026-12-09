@@ -527,3 +527,40 @@ historias:
       titulo: ¿Para qué usarías una *fatbike?*
       subtitulo: Trabajo, paseo o escapadas. Dínoslo por mensaje.
       tamano: 100
+
+  # --- Semana del 11 al 17/1/2027 (revisión del 9/12/2026) ---
+  - id: reyes-bici
+    fecha: "2027-01-12 21:00"
+    diapositiva:
+      tipo: portada
+      antetitulo: Te preguntamos
+      titulo: ¿Has estrenado *bici* este año?
+      subtitulo: Cuéntanos cuál por mensaje.
+      tamano: 100
+
+  - id: dato-6kmh
+    fecha: "2027-01-14 21:00"
+    diapositiva:
+      tipo: dato
+      antetitulo: Dato de la norma
+      numero: 6
+      unidad: km/h
+      texto: es lo máximo que puede ayudarte el motor sin pedalear en una bici legal.
+
+  - id: sabado-anillo
+    fecha: "2027-01-16 12:30"
+    diapositiva:
+      tipo: portada
+      antetitulo: Plan de sábado
+      titulo: Vuelta al centro por el *Anillo Ciclista*
+      subtitulo: Rodea Ciutat Vella sin coche.
+      tamano: 100
+
+  - id: domingo-trayecto
+    fecha: "2027-01-17 12:30"
+    diapositiva:
+      tipo: portada
+      antetitulo: Te preguntamos
+      titulo: ¿Cuánto tardas en llegar *al trabajo?*
+      subtitulo: Dinos tu trayecto y lo comparamos en bici.
+      tamano: 100
