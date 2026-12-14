@@ -1186,5 +1186,16 @@
     "tiktok": {
       "aviso": "2026-12-13T12:30+01:00"
     }
+  },
+  "reel-invierno": {
+    "instagram": {
+      "id": "18156690244572882",
+      "fecha": "2026-12-14T18:30+01:00"
+    },
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7719213536806782979",
+      "estado": "SEND_TO_USER_INBOX",
+      "fecha": "2026-12-14T18:31+01:00"
+    }
   }
 }
