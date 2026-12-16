@@ -1043,3 +1043,69 @@ publicaciones:
       Mándaselo a quien vive en València.
 
       #urbanfatbikes #valencia #anillociclista #carrilbici #bicivalencia
+
+  # --- Semana del 18 al 22/1/2027 (revisión del 16/12/2026) ---
+  - id: reel-blue-monday
+    fecha: "2027-01-18 18:30"
+    archivos:
+      - rapido-blue-monday.mp4  # reel rápido (reels_rapidos.py)
+    texto: |
+      18 de enero, Blue Monday: el lunes «más triste» del año… ¿y si sales a rodar? 🚲
+
+      La urbanfatbikes V8, nueva en España: 250 W, ensayada según la norma europea EN 15194. Sin atasco y al aire libre.
+
+      Mándaselo a quien hoy necesita desconectar.
+
+      #urbanfatbikes #fatbike #bluemonday #bicicletaelectrica #movilidadurbana
+
+  - id: reel-cinco-metros
+    fecha: "2027-01-19 18:30"
+    archivos:
+      - rapido-cinco-metros.mp4  # reel rápido (reels_rapidos.py)
+    texto: |
+      5 metros: la distancia mínima que debe dejar un coche a la bici que va delante en su carril (Real Decreto 518/2026) 🚗🚲
+
+      Está en vigor desde el 1 de octubre de 2026, con la reforma del Reglamento General de Circulación para proteger a los usuarios vulnerables. Norma nueva 1/3.
+
+      Mándaselo a quien conduce pegado a las bicis.
+
+      #urbanfatbikes #normasbici #dgt #seguridadvial #fatbike
+
+  - id: reel-doble-sentido
+    fecha: "2027-01-20 18:30"
+    archivos:
+      - rapido-doble-sentido.mp4  # reel rápido (reels_rapidos.py)
+    texto: |
+      Calles de un carril a 30 km/h: la bici puede ir en los dos sentidos… solo si la señal lo autoriza ↔️
+
+      Es otra novedad de la reforma del Reglamento General de Circulación (en vigor desde el 1/10/2026). Sin señal, siempre en tu sentido. Norma nueva 2/3.
+
+      Mándaselo a quien va en bici por la ciudad.
+
+      #urbanfatbikes #normasbici #dgt #carrilbici #fatbike
+
+  - id: reel-centro-carril
+    fecha: "2027-01-21 18:30"
+    archivos:
+      - rapido-centro-carril.mp4  # reel rápido (reels_rapidos.py)
+    texto: |
+      En ciudad, la bici circula preferentemente por el centro del carril: lo dice la reforma del Reglamento de 2026 🚲
+
+      Así te ven mejor y nadie te adelanta rozando. Norma nueva 3/3.
+
+      Mándaselo a quien pita a las bicis.
+
+      #urbanfatbikes #normasbici #dgt #seguridadvial #fatbike
+
+  - id: reel-sant-vicent
+    fecha: "2027-01-22 18:30"
+    archivos:
+      - rapido-sant-vicent.mp4  # reel rápido (reels_rapidos.py)
+    texto: |
+      22 de enero: Sant Vicent Màrtir, patrón de la ciudad de València ⛪
+
+      Sant Vicent Ferrer es el patrón de la Comunitat Valenciana: no es lo mismo. ¿Plan para hoy? Vuelta en bici por el centro.
+
+      Mándaselo a un valenciano a ver si lo sabía.
+
+      #urbanfatbikes #valencia #santvicent #bicivalencia #fatbike

@@ -564,3 +564,40 @@ historias:
       titulo: ¿Cuánto tardas en llegar *al trabajo?*
       subtitulo: Dinos tu trayecto y lo comparamos en bici.
       tamano: 100
+
+  # --- Semana del 18 al 24/1/2027 (revisión del 16/12/2026) ---
+  - id: encuesta-pegado
+    fecha: "2027-01-19 21:00"
+    diapositiva:
+      tipo: portada
+      antetitulo: Te preguntamos
+      titulo: ¿Te han pasado *pegado* yendo en bici?
+      subtitulo: Cuéntanos dónde por mensaje.
+      tamano: 100
+
+  - id: dato-5m
+    fecha: "2027-01-21 21:00"
+    diapositiva:
+      tipo: dato
+      antetitulo: Norma nueva
+      numero: 5
+      unidad: m
+      texto: es la distancia mínima que debe dejar un coche a la bici que va delante en su carril.
+
+  - id: sabado-sant-vicent
+    fecha: "2027-01-23 12:30"
+    diapositiva:
+      tipo: portada
+      antetitulo: Plan de sábado
+      titulo: Por València *en bici* sin prisas
+      subtitulo: Turia, Anillo Ciclista o la playa. ¿Cuál eliges?
+      tamano: 100
+
+  - id: domingo-norma
+    fecha: "2027-01-24 12:30"
+    diapositiva:
+      tipo: portada
+      antetitulo: Te preguntamos
+      titulo: ¿Qué *norma* te sorprendió más?
+      subtitulo: 5 metros, doble sentido o centro del carril.
+      tamano: 100
