@@ -1272,5 +1272,16 @@
     "tiktok": {
       "aviso": "2026-12-17T21:00+01:00"
     }
+  },
+  "reel-v8-de-cerca": {
+    "instagram": {
+      "id": "17890022889512276",
+      "fecha": "2026-12-18T18:30+01:00"
+    },
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7720697697568688150",
+      "estado": "SEND_TO_USER_INBOX",
+      "fecha": "2026-12-18T18:30+01:00"
+    }
   }
 }
