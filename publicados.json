@@ -1350,5 +1350,16 @@
     "tiktok": {
       "aviso": "2026-12-22T21:00+01:00"
     }
+  },
+  "reel-escapadas-valencia": {
+    "instagram": {
+      "id": "18206550364386177",
+      "fecha": "2026-12-23T18:30+01:00"
+    },
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7722553309994977302",
+      "estado": "SEND_TO_USER_INBOX",
+      "fecha": "2026-12-23T18:31+01:00"
+    }
   }
 }
