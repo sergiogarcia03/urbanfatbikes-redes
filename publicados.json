@@ -1393,5 +1393,16 @@
     "tiktok": {
       "aviso": "2026-12-24T21:00+01:00"
     }
+  },
+  "reel-preguntas": {
+    "instagram": {
+      "id": "17960649588035249",
+      "fecha": "2026-12-25T18:30+01:00"
+    },
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7723295663626242070",
+      "estado": "SEND_TO_USER_INBOX",
+      "fecha": "2026-12-25T18:31+01:00"
+    }
   }
 }
