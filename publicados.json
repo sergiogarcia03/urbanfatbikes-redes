@@ -1514,5 +1514,16 @@
     "tiktok": {
       "aviso": "2026-12-31T21:00+01:00"
     }
+  },
+  "reel-propositos": {
+    "instagram": {
+      "id": "18121276940328712",
+      "fecha": "2027-01-01T18:30+01:00"
+    },
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7725893223394134038",
+      "estado": "SEND_TO_USER_INBOX",
+      "fecha": "2027-01-01T18:31+01:00"
+    }
   }
 }
